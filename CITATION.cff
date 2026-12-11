@@ -7,7 +7,8 @@ authors:
     given-names: "Mauricio"
 repository-code: "https://github.com/mpena2099/rastro"
 license: MIT
-date-released: "2026-10-22"
+version: "0.1.0"
+date-released: "2026-12-11"
 keywords:
   - "brown dwarfs"
   - "CatWISE2020"
