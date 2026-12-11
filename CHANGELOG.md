@@ -1,9 +1,11 @@
 # Changelog
 
 Formato baseado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
-O projeto segue versionamento semântico.
+Versões no [versionamento semântico](https://semver.org/lang/pt-BR/): release com recurso novo sobe o número do meio (`v0.2.0`), release só com correções sobe o último (`v0.1.1`). A tag e `version` no `pyproject.toml` mudam juntas.
 
-## Não lançado
+## [Não lançado]
+
+## [0.1.0] - 2026-12-11
 
 Primeira versão da ferramenta: o pipeline, o app de revisão e o site.
 
